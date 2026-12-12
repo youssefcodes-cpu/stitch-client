@@ -1,0 +1,6 @@
+{
+  "name": "Sahara Stitch",
+  "description": "Heavyweight cotton tracksuit sets and editorial lookbook for Sahara Stitch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
